@@ -42,6 +42,8 @@
 
 <p align="left">- 🔭 I’m working as a Data Engineer | Generative AI Specialist | Computer Vision Expert | Python Developer<br>- 📚 I'm currently learning advanced data engineering workflows, multi-agent AI systems, and cloud-native machine learning<br>- ⚡ In my free time I explore new AI tools, contribute to open-source projects, and build end-to-end automation systems</p>
 
+🎓 [Salman Sajid - Google Scholar](https://scholar.google.com/citations?user=lB0ueVoAAAAJ)
+
 ###
 
 <h3 align="left">🛠 Language and tools</h3>
